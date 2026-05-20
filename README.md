@@ -20,3 +20,4 @@ The goal of this dashboard is to analyze sales performance, profit trends, custo
 - Business performance analysis
 # Conclusion
 This dashboard helps businesses monitor performance, identify profitable areas, and make data-driven decisions.
+Snapshot / Demos- https://github.com/PoojaMishra440/Power-BI-Dashboard-Ecommerce-sales-Report/blob/main/Screenshot%202026-05-20%20135002.png
